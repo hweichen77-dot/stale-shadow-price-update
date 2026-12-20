@@ -1,0 +1,17 @@
+{
+ "lmp_files": 107119,
+ "lmp_skipped_repeated_hour": 39,
+ "lmp_seconds_median": 2.0,
+ "lmp_seconds_p90": 3.0,
+ "lmp_seconds_p99": 5.0,
+ "lmp_seconds_max": 3346.0,
+ "lmp_seconds_min": 1.0,
+ "lmp_later_than_60s": 20,
+ "lmp_share_within_60s": 0.9998132917596319,
+ "shadow_files": 8713,
+ "shadow_share_posted_between_0500_and_0600": 0.9997704579364168,
+ "shadow_minute_median": 5.0,
+ "shadow_minute_min": 5.0,
+ "shadow_minute_max": 20.95,
+ "shadow_outside": 2
+}

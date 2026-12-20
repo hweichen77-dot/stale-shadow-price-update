@@ -1,0 +1,50 @@
+{
+ "year1": {
+  "rows": 1261122,
+  "max_price_minus_cap": 0.0,
+  "min_price": 0.0,
+  "rows_above_cap_exact": 0,
+  "flat_positive_runs": 37,
+  "flat_positive_total_above_1": 3,
+  "blind_targets": {
+   "HHGTOM_1|BASE CASE": 3
+  },
+  "blind_sum": 3,
+  "blind_union": 3,
+  "hh_flat_runs": 3,
+  "hh_flat_only_positive": true
+ },
+ "a": {
+  "rows": 261083,
+  "max_price_minus_cap": 0.0,
+  "min_price": 0.0,
+  "rows_above_cap_exact": 0
+ },
+ "b": {
+  "rows": 777180,
+  "max_price_minus_cap": 0.0,
+  "min_price": 0.0,
+  "rows_above_cap_exact": 0,
+  "flat_positive_runs": 162,
+  "flat_positive_total_above_1": 160,
+  "blind_targets": {
+   "HHGTOM_1|BASE CASE": 140,
+   "HI_LONE_TLINE_1|BASE CASE": 18,
+   "MLB_SLR_TLINE_1|BASE CASE": 2
+  },
+  "blind_sum": 160,
+  "blind_union": 160,
+  "hh_flat_runs": 140,
+  "hh_flat_only_positive": true
+ },
+ "c": {
+  "rows": 177383,
+  "max_price_minus_cap": 0.0,
+  "min_price": 0.0,
+  "rows_above_cap_exact": 0
+ },
+ "leak": {
+  "days": 7,
+  "max_change": 0.0
+ }
+}

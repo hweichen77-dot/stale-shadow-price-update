@@ -1,0 +1,22 @@
+{
+ "Y": {
+  "own_late": 12,
+  "own_late_after_own_label": 5,
+  "max_delay_min": 55.8
+ },
+ "A": {
+  "own_late": 2,
+  "own_late_after_own_label": 0,
+  "max_delay_min": 19.7
+ },
+ "B": {
+  "own_late": 22,
+  "own_late_after_own_label": 14,
+  "max_delay_min": 155.7
+ },
+ "C": {
+  "own_late": 3,
+  "own_late_after_own_label": 3,
+  "max_delay_min": 27.1
+ }
+}

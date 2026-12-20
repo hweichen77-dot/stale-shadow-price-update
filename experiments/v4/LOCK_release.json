@@ -1,0 +1,8 @@
+{
+ "data.py": {
+  "locked_sha256": "7beefefce2312e8f6602dd8cf914355f76ba7f1f581b0b728e5eeb7e7be61a00",
+  "released_sha256": "1702db2d684b639c94b801c9973ab73e3776af2ada87cbd4c54f37f3f90ce737",
+  "changed_line": 11,
+  "change": "default folder for development data replaced by a relative name, to remove a local path"
+ }
+}

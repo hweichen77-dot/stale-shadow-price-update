@@ -1,0 +1,7 @@
+{
+ "treesBelowUpdateEveryPeriod": true,
+ "ageShareY": 0.9964445025103119,
+ "updateBelowLastEveryAgeGroupTo70": true,
+ "noPairLabelAboveWindowCap": true,
+ "lateRunsChangeNothingAtOneDecimal": true
+}

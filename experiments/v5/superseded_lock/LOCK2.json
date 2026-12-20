@@ -1,0 +1,22 @@
+{
+ "hashes": {
+  "v4/data.py": "7beefefce2312e8f6602dd8cf914355f76ba7f1f581b0b728e5eeb7e7be61a00",
+  "v4/core.py": "4c3cf53f548e09f6d970068114b69010b8b56b441c264b35449a033bae3d64ab",
+  "v4/stats.py": "93f2e08380b1de888c1c95ff903eb2c34ef7c0cb52edf68ff0a82a6ef8e14784",
+  "v4/run_confirm.py": "a80aaf0638858206cbfdc0f89da8e9b49f8981fd522ac01df4fa0e5734a07d04",
+  "v4/run_dev.py": "0ca906cdffce6e35e962cd1441a6b66a96a7db2c3b7313c6ca626cb9e586427d",
+  "v4/fetch_archive.py": "0bcd6723d7d0e643dab9d425a9434b33b33709856986ec41004fd5daa774b06e",
+  "v4/PROTOCOL.md": "cfe271cdc9c17b11803e9a9f7961fe30c72e28427f593bf9ba64581dc5756f5c",
+  "v5/extra.py": "bd472aa13803b6183d88b6eb5a289e7a9c1c9c3a83ad6b237525e758e0b9b496",
+  "v5/report2.py": "de98170e826122d9aaa671a28852860e8f99b6cfb92475597fce33819301c356",
+  "v5/PROTOCOL2.md": "acf0312148f81adc318f0fae9bfc162e554aab65fd41c899c62c30754654a8e9"
+ },
+ "locked_at_utc": "2026-11-25T19:12:29+00:00",
+ "note": "no file posted after the September 1 2025 bundles of the first download is on disk, and no later price or shadow price value has been read",
+ "python": "3.12.13",
+ "numpy": "2.5.5",
+ "scipy": "1.18.1",
+ "pandas": "3.1.1",
+ "scikit-learn": "1.9.1",
+ "platform": "macOS-26.2-arm64-arm-64bit"
+}

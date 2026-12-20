@@ -1,0 +1,11 @@
+{
+ "hashes": {
+  "data.py": "7beefefce2312e8f6602dd8cf914355f76ba7f1f581b0b728e5eeb7e7be61a00",
+  "core.py": "4c3cf53f548e09f6d970068114b69010b8b56b441c264b35449a033bae3d64ab",
+  "stats.py": "93f2e08380b1de888c1c95ff903eb2c34ef7c0cb52edf68ff0a82a6ef8e14784",
+  "run_confirm.py": "a80aaf0638858206cbfdc0f89da8e9b49f8981fd522ac01df4fa0e5734a07d04",
+  "PROTOCOL.md": "cfe271cdc9c17b11803e9a9f7961fe30c72e28427f593bf9ba64581dc5756f5c"
+ },
+ "locked_at_utc": "2026-11-23T21:40:12+00:00",
+ "note": "no unseen label or price content had been read; archive download in progress"
+}

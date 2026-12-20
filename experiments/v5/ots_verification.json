@@ -1,0 +1,95 @@
+[
+ {
+  "lock": "experiments/v5/superseded_lock/LOCK2.json",
+  "locked_at_utc": "2026-11-25T19:12:29+00:00",
+  "sha256": "574e6c72f3d0d215aae544e65529da100ab9985dae3f8e559468af5fbe3e16b8",
+  "digest_matches_proof": true,
+  "blocks": [
+   {
+    "height": 977558,
+    "block_hash": "0000000000000000000002f2abf8c985d746af895e7464d51ba1c9fdb0d0f33e",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T19:17:11+00:00"
+   },
+   {
+    "height": 977560,
+    "block_hash": "0000000000000000000129e025b9ebc6269a1ca4fd7532b7e1ca4fce876ad30a",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T19:37:10+00:00"
+   },
+   {
+    "height": 977583,
+    "block_hash": "00000000000000000001232da3577442867c640e7cad23c726e7a51d5df0f51e",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T23:03:12+00:00"
+   },
+   {
+    "height": 977592,
+    "block_hash": "0000000000000000000069ad8ebc63f4a56c53c5948f2fd49c41804afcffd32c",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T23:46:17+00:00"
+   }
+  ],
+  "verified": true
+ },
+ {
+  "lock": "experiments/v5/superseded_lock/LOCK2_b.json",
+  "locked_at_utc": "2026-11-25T19:12:44+00:00",
+  "sha256": "4b168de82352fbb63137afbfd7806ab0b21fc6f1cf564ee02854a2de527f35d8",
+  "digest_matches_proof": true,
+  "blocks": [
+   {
+    "height": 977558,
+    "block_hash": "0000000000000000000002f2abf8c985d746af895e7464d51ba1c9fdb0d0f33e",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T19:17:11+00:00"
+   },
+   {
+    "height": 977560,
+    "block_hash": "0000000000000000000129e025b9ebc6269a1ca4fd7532b7e1ca4fce876ad30a",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T19:37:10+00:00"
+   },
+   {
+    "height": 977583,
+    "block_hash": "00000000000000000001232da3577442867c640e7cad23c726e7a51d5df0f51e",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T23:03:12+00:00"
+   },
+   {
+    "height": 977592,
+    "block_hash": "0000000000000000000069ad8ebc63f4a56c53c5948f2fd49c41804afcffd32c",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T23:46:17+00:00"
+   }
+  ],
+  "verified": true
+ },
+ {
+  "lock": "experiments/v5/LOCK2.json",
+  "locked_at_utc": "2026-11-25T20:17:42+00:00",
+  "sha256": "0fc7b8a54069748cce10d5cc5fb4110197a1a40ac37664a339cbe7eb2bdd7f62",
+  "digest_matches_proof": true,
+  "blocks": [
+   {
+    "height": 977567,
+    "block_hash": "00000000000000000000caa69157cabf2e1960342760de91af113478f8d76291",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T20:39:39+00:00"
+   },
+   {
+    "height": 977583,
+    "block_hash": "00000000000000000001232da3577442867c640e7cad23c726e7a51d5df0f51e",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T23:03:12+00:00"
+   },
+   {
+    "height": 977592,
+    "block_hash": "0000000000000000000069ad8ebc63f4a56c53c5948f2fd49c41804afcffd32c",
+    "merkle_root_matches": true,
+    "block_time_utc": "2026-11-25T23:46:17+00:00"
+   }
+  ],
+  "verified": true
+ }
+]

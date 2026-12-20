@@ -1,0 +1,58 @@
+{
+ "Y": {
+  "days": 365,
+  "score_update": 61.73,
+  "score_last": 99.84,
+  "score_trees": 78.6,
+  "gain_update": {
+   "gain_pct": 38.17,
+   "lo_pct": 33.44,
+   "hi_pct": 42.85,
+   "p": 9.99950002499875e-05
+  },
+  "gain_trees": {
+   "gain_pct": 21.27,
+   "lo_pct": 17.84,
+   "hi_pct": 24.77,
+   "p": 9.99950002499875e-05
+  },
+  "coverage_above_1_update": 0.8439,
+  "coverage_above_1_last": 0.8781,
+  "crossfit_gain": {
+   "gain_pct": 38.83,
+   "lo_pct": 34.34,
+   "hi_pct": 43.32,
+   "p": 9.99950002499875e-05
+  },
+  "crossfit_coverage_above_1_report": 0.860326348302138,
+  "rerun_update_score_equals_locked": true
+ },
+ "B": {
+  "days": 266,
+  "score_update": 51.81,
+  "score_last": 77.88,
+  "score_trees": 66.49,
+  "gain_update": {
+   "gain_pct": 33.47,
+   "lo_pct": 25.94,
+   "hi_pct": 40.77,
+   "p": 9.99950002499875e-05
+  },
+  "gain_trees": {
+   "gain_pct": 14.62,
+   "lo_pct": 10.96,
+   "hi_pct": 18.57,
+   "p": 9.99950002499875e-05
+  },
+  "coverage_above_1_update": 0.8421,
+  "coverage_above_1_last": 0.8803,
+  "crossfit_gain": {
+   "gain_pct": 34.66,
+   "lo_pct": 27.83,
+   "hi_pct": 41.32,
+   "p": 9.99950002499875e-05
+  },
+  "crossfit_coverage_above_1_report": 0.8600798021558493,
+  "rerun_update_score_equals_locked": true
+ }
+}

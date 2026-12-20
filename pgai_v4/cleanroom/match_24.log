@@ -1,0 +1,8 @@
+run/size/node mismatches 0 0 0 of 24
+last max |rel score| 0.00e+00 max |rel mae| 0.00e+00 max per-run score gap 0.00e+00 max cover gap 0.00e+00 days above 1e-6 0
+update max |rel score| 6.11e-12 max |rel mae| 6.34e-12 max per-run score gap 3.65e-08 max cover gap 0.00e+00 days above 1e-6 0
+unbounded max |rel score| 1.32e-11 max |rel mae| 1.10e-11 max per-run score gap 3.78e-08 max cover gap 0.00e+00 days above 1e-6 0
+raw max |rel score| 1.67e-11 max |rel mae| 1.03e-11 max per-run score gap 1.73e-08 max cover gap 0.00e+00 days above 1e-6 0
+twelve max |rel score| 2.14e-12 max |rel mae| 4.71e-13 max per-run score gap 2.49e-09 max cover gap 0.00e+00 days above 1e-6 0
+stale max |rel score| 2.22e-16 max |rel mae| 3.33e-16 max per-run score gap 1.82e-12 max cover gap 0.00e+00 days above 1e-6 0
+inverse max |rel score| 7.79e-12 max |rel mae| 6.38e-12 max per-run score gap 2.34e-08 max cover gap 0.00e+00 days above 1e-6 0

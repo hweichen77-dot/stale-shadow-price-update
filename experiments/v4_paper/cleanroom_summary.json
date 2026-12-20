@@ -1,0 +1,12 @@
+{
+ "days_text_only": 24,
+ "gain_text_only": 34.15931084198457,
+ "gain_locked_same_days": 37.2948227941265,
+ "raw_text_only": -2.5813377154892514,
+ "raw_locked_same_days": -0.47910342890753466,
+ "no_clip_gain": 33.519322768366465,
+ "raw_without_fold_standardizing": 4.052189738170709,
+ "choices": 16,
+ "days_matched": 365,
+ "worst_relative_gap": 1.2350787059745016e-10
+}

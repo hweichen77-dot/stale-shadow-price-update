@@ -1,0 +1,29 @@
+{
+ "year1": {
+  "days_orig": 365,
+  "days_unknown": 365,
+  "silent_runs_scored_in_original": 586,
+  "scored_runs_original": 107157,
+  "scored_runs_unknown": 106571,
+  "original": {
+   "gain_pct": 38.167,
+   "lo_pct": 33.436,
+   "hi_pct": 42.849,
+   "p": 9.99950002499875e-05
+  },
+  "score_only_exclusion": {
+   "gain_pct": 38.166,
+   "lo_pct": 33.436,
+   "hi_pct": 42.849,
+   "p": 9.99950002499875e-05
+  },
+  "unknown_everywhere": {
+   "gain_pct": 38.111,
+   "lo_pct": 33.38,
+   "hi_pct": 42.798,
+   "p": 9.99950002499875e-05
+  },
+  "cover_active_original": 0.8439,
+  "cover_active_unknown": 0.8439
+ }
+}

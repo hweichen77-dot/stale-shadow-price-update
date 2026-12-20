@@ -1,0 +1,66 @@
+{
+ "Y": {
+  "blind_pairs": [
+   "HHGTOM_1|BASE CASE"
+  ],
+  "flat_positive_runs_scored": 37,
+  "blind_pair_days_removed": 59,
+  "all": {
+   "gain_pct": 38.167,
+   "lo_pct": 33.436,
+   "hi_pct": 42.849,
+   "p": 9.99950002499875e-05
+  },
+  "all_from_pair_scores": {
+   "gain_pct": 38.167,
+   "lo_pct": 33.436,
+   "hi_pct": 42.849,
+   "p": 9.99950002499875e-05
+  },
+  "without_flat_positive_runs": {
+   "gain_pct": 38.166,
+   "lo_pct": 33.436,
+   "hi_pct": 42.849,
+   "p": 9.99950002499875e-05
+  },
+  "without_blind_pairs": {
+   "gain_pct": 38.176,
+   "lo_pct": 33.455,
+   "hi_pct": 42.854,
+   "p": 9.99950002499875e-05
+  }
+ },
+ "B": {
+  "blind_pairs": [
+   "HHGTOM_1|BASE CASE",
+   "HI_LONE_TLINE_1|BASE CASE",
+   "MLB_SLR_TLINE_1|BASE CASE"
+  ],
+  "flat_positive_runs_scored": 162,
+  "blind_pair_days_removed": 197,
+  "all": {
+   "gain_pct": 33.475,
+   "lo_pct": 25.938,
+   "hi_pct": 40.768,
+   "p": 9.99950002499875e-05
+  },
+  "all_from_pair_scores": {
+   "gain_pct": 33.475,
+   "lo_pct": 25.938,
+   "hi_pct": 40.768,
+   "p": 9.99950002499875e-05
+  },
+  "without_flat_positive_runs": {
+   "gain_pct": 33.479,
+   "lo_pct": 25.94,
+   "hi_pct": 40.776,
+   "p": 9.99950002499875e-05
+  },
+  "without_blind_pairs": {
+   "gain_pct": 33.688,
+   "lo_pct": 26.088,
+   "hi_pct": 41.054,
+   "p": 9.99950002499875e-05
+  }
+ }
+}

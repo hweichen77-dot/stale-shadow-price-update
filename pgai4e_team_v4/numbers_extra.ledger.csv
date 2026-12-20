@@ -1,0 +1,25 @@
+name,text,source
+rhoYoungY,0.80,additional_experiments/age_persistence.json year1.rho_by_age.0-20.median_rho
+rhoOldY,0.51,additional_experiments/age_persistence.json year1.rho_by_age.60-70.median_rho
+coverAllY,0.981,experiments/v4/confirm_results.json pair60.summary.methods.update.cover (0.98117; tallies.json overall_cover 0.9811 agrees)
+coverYoungY,0.880,additional_experiments/age_persistence.json year1.coverage_active_by_age.0-20.update
+coverOldY,0.814,additional_experiments/age_persistence.json year1.coverage_active_by_age.60-70.update
+silentY,586,additional_experiments/missing_labels.json year1.silent_runs_scored_in_original
+silentB,"1{,}470",additional_experiments/missing_labels.json B.silent_runs_scored_in_original
+gainSilentY,38.1,additional_experiments/missing_labels.json year1.unknown_everywhere.gain_pct
+gainSilentB,33.5,additional_experiments/missing_labels.json B.unknown_everywhere.gain_pct
+priceDelayY,2,additional_experiments/timing_audit.json periods.Y.price_delay_seconds_median
+anchorLateB,33,additional_experiments/strict_rerun.json B.anchor_late_scored
+rhoShareY,62,additional_experiments/age_persistence.json year1.rho_share_above_half
+rhoPairsY,463,additional_experiments/age_persistence.json year1.rho_pairs
+crossCoverY,0.860,experiments/v5/year1_report.json methods.crossfit.active.cover.value
+crossCoverB,0.860,experiments/v5/ext_b_report.json methods.crossfit.active.cover.value
+flatPosGainB,33.5,additional_experiments/label_sensitivity.json B.without_flat_positive_runs.gain_pct
+blindGainB,33.7,additional_experiments/label_sensitivity.json B.without_blind_pairs.gain_pct
+ownLateY,12,additional_experiments/strict_rerun.json Y.own_late_scored
+ownLateB,22,additional_experiments/strict_rerun.json B.own_late_scored
+ownLateA,2,additional_experiments/strict_rerun.json A.own_late_scored
+ownLateC,3,additional_experiments/strict_rerun.json C.own_late_scored
+strictGainB,33.5,additional_experiments/strict_rerun.json B.strict_anchor_and_on_time_only.gain_pct
+strictGainBLo,25.9,additional_experiments/strict_rerun.json B.strict_anchor_and_on_time_only.lo_pct
+strictGainBHi,40.7,additional_experiments/strict_rerun.json B.strict_anchor_and_on_time_only.hi_pct
